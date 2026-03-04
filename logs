@@ -1,0 +1,34 @@
+2026-03-04 23:08:05 [main] INFO  c.xiaoming.BackendApplicationTests - Starting BackendApplicationTests using Java 21.0.9 with PID 21406 (started by mac in /Users/mac/Desktop/xiaomingsite/backend)
+2026-03-04 23:08:05 [main] INFO  c.xiaoming.BackendApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-03-04 23:08:05 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-04 23:08:05 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-04 23:08:05 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 6 ms. Found 0 JPA repository interfaces.
+2026-03-04 23:08:05 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-04 23:08:05 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-04 23:08:05 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 1 ms. Found 0 Redis repository interfaces.
+2026-03-04 23:08:05 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-04 23:08:06 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-03-04 23:08:06 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-03-04 23:08:06 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-04 23:08:06 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-04 23:08:06 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1ed12d10
+2026-03-04 23:08:06 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-04 23:08:06 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-04 23:08:06 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-04 23:08:06 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-04 23:08:07 [main] INFO  org.redisson.Version - Redisson 3.30.0
+2026-03-04 23:08:07 [main] WARN  i.n.r.d.DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+2026-03-04 23:08:07 [redisson-netty-1-5] INFO  o.r.connection.ConnectionsHolder - 1 connections initialized for localhost/127.0.0.1:6379
+2026-03-04 23:08:07 [redisson-netty-1-20] INFO  o.r.connection.ConnectionsHolder - 24 connections initialized for localhost/127.0.0.1:6379
+2026-03-04 23:08:07 [main] WARN  o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: d1af1a83-4c6e-4233-9a6c-6784b4a0d157
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-03-04 23:08:07 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-04 23:08:07 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@356c8fa9, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@67e42fd6, org.springframework.security.web.context.SecurityContextHolderFilter@257ba195, org.springframework.security.web.header.HeaderWriterFilter@616549c, org.springframework.web.filter.CorsFilter@4e9ab294, org.springframework.security.web.csrf.CsrfFilter@58c48b92, org.springframework.security.web.authentication.logout.LogoutFilter@13623138, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@2667a238, org.springframework.security.web.authentication.ui.DefaultLoginPageGeneratingFilter@597050fa, org.springframework.security.web.authentication.ui.DefaultLogoutPageGeneratingFilter@72a522f1, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@106277d6, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@46e05384, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6d0ef6dc, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2365facb, org.springframework.security.web.access.ExceptionTranslationFilter@5a637c4f, org.springframework.security.web.access.intercept.AuthorizationFilter@7d5238b4]
+2026-03-04 23:08:07 [main] INFO  c.xiaoming.BackendApplicationTests - Started BackendApplicationTests in 2.829 seconds (process running for 3.211)
+2026-03-04 23:08:08 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-04 23:08:08 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-04 23:08:08 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
