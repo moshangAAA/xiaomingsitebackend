@@ -33,7 +33,7 @@ spring:
 
 # JWT (env variables)
 jwt:
-  secret: ${JWT_SECRET}
+  secret: ${JWT_SECRET:0c01c35a9f2bb48876a03e33fabe8dcdd7af2a36622b40e371f92aae65bef14a}
   expiration: ${JWT_EXPIRATION:86400000}
 
 # Alibaba Cloud SMS (env variables)
